@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="marsela &amp;patrecia olive"/>
+        <attribute name="authors" value="RPL"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 02:54:59 PM"/>
+        <attribute name="created" value="UlBMO0RFU0tUT1AtUTEySkVEOTsyMDI1LTEwLTAyOzAxOjEyOjE2IFBNOzI1MzY="/>
+        <attribute name="edited" value="UlBMO0RFU0tUT1AtUTEySkVEOTsyMDI1LTEwLTAyOzAyOjU0OjU5IFBNOzE7MjY1OA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x" type="Integer" array="True" size="5"/>
+            <declare name="a, b, c, tempo" type="Integer" array="False" size=""/>
+            <assign variable="c" expression="0"/>
+            <output expression="&quot;masukkan nilai&quot;" newline="True"/>
+            <for variable="a" start="0" end="4" direction="inc" step="1">
+                <input variable="x[a]"/>
+            </for>
+            <for variable="a" start="0" end="4" direction="inc" step="1">
+                <for variable="b" start="a+1" end="4" direction="inc" step="1">
+                    <if expression="x[a]&gt;x[b]">
+                        <then>
+                            <assign variable="tempo" expression="x[a]"/>
+                            <assign variable="x[a]" expression="x[b]"/>
+                            <assign variable="x[b]" expression="tempo"/>
+                        </then>
+                        <else/>
+                    </if>
+                </for>
+            </for>
+            <for variable="a" start="0" end="4" direction="inc" step="1">
+                <output expression="x[a]" newline="True"/>
+                <assign variable="c" expression="c+x[a]"/>
+            </for>
+            <output expression="&quot;total:&quot;&amp;c" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
